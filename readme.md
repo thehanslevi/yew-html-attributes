@@ -34,7 +34,7 @@ pub fn input(props:&InputProps) -> Html {
 ### The `element` parameters
 
 By default the macro only adds the attributes common to all html element. 
-If you want element to recieve all it's associated attributes provide the `element` parameter in `has_html_attributes`
+If you want element to receive all its associated attributes provide the `element` parameter in `has_html_attributes`
 
 ```rs
 use yew::prelude::*;
